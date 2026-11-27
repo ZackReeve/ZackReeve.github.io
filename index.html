@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- REPLACE: your name and a one-line description (shows in search results and link previews) -->
+  <title>Your Name — Portfolio</title>
+  <meta name="description" content="Your Name: engineer and maker. Resume, projects and art.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Sticky navigation: stays at the top while scrolling -->
+  <nav class="site-nav" aria-label="Main">
+    <div class="inner">
+      <a class="brand" href="#top"><span class="full">Your Name</span><span class="short">YN</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="art.html">Art</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="top">
+
+    <!-- ================= ABOUT / HERO ================= -->
+    <section class="hero" id="about">
+      <p class="kicker">Portfolio</p>
+      <h1>Your Name</h1>
+      <p class="lede">
+        REPLACE: One or two sentences about who you are and what you do,
+        e.g. "Mechanical engineer working on signal processing and numerical methods."
+      </p>
+
+      <div class="byline">
+        <!-- REPLACE: put a photo at images/headshot.jpg (square works best) -->
+        <img class="avatar" src="images/headshot.jpg" alt="" onerror="this.onerror=null;this.removeAttribute('src')">
+        <div>
+          <strong>Your Name</strong><br>
+          City, State · Open to opportunities
+        </div>
+        <div class="links">
+          <a href="mailto:you@example.com">Email</a>
+          <a href="https://github.com/yourusername">GitHub</a>
+          <a href="https://www.linkedin.com/in/yourusername">LinkedIn</a>
+        </div>
+      </div>
+
+      <p style="margin-top:32px">
+        REPLACE: A short introduction written like the opening paragraph of an article.
+        What drew you to your field, what you're working on right now, and what kind
+        of work you're looking for next.
+      </p>
+      <p>
+        A second paragraph can talk about how you like to work, or something
+        interesting outside your job that gives readers a sense of who you are.
+      </p>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ================= RESUME ================= -->
+    <section id="resume">
+      <div class="section-head">
+        <h2>Resume</h2>
+        <!-- REPLACE: put your resume PDF at files/resume.pdf -->
+        <a class="btn" href="files/resume.pdf" target="_blank" rel="noopener">Download PDF</a>
+      </div>
+
+      <h4 class="subhead">Experience</h4>
+
+      <div class="entry">
+        <h3>Job Title</h3>
+        <span class="meta">2024 – Present</span>
+        <div class="org">Company Name · City, State</div>
+        <ul>
+          <li>Accomplishment with a measurable result, e.g. "Cut processing time 40% by…"</li>
+          <li>Another responsibility or achievement that shows impact.</li>
+          <li>Tools or methods you used to do it.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <h3>Previous Job Title</h3>
+        <span class="meta">2022 – 2024</span>
+        <div class="org">Company Name · City, State</div>
+        <ul>
+          <li>Accomplishment with a measurable result.</li>
+          <li>Another responsibility or achievement.</li>
+        </ul>
+      </div>
+
+      <div class="entry">
+        <h3>Internship Title</h3>
+        <span class="meta">Summer 2021</span>
+        <div class="org">Company Name · City, State</div>
+        <ul>
+          <li>What you built or learned.</li>
+        </ul>
+      </div>
+
+      <h4 class="subhead">Education</h4>
+
+      <div class="entry">
+        <h3>B.S. in Your Major</h3>
+        <span class="meta">2018 – 2022</span>
+        <div class="org">University Name · Minor, honors, GPA (optional)</div>
+      </div>
+
+      <h4 class="subhead">Skills</h4>
+      <ul class="tags">
+        <li>MATLAB</li>
+        <li>Python</li>
+        <li>Signal Processing</li>
+        <li>Linear Algebra</li>
+        <li>Git</li>
+        <li>Skill</li>
+        <li>Skill</li>
+      </ul>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects">
+      <div class="section-head">
+        <h2>Projects</h2>
+      </div>
+
+      <!-- Copy one <article class="story"> block per project.
+           Swap the <div class="thumb"> for <img class="thumb" src="images/project.jpg" alt="…"> -->
+
+      <article class="story">
+        <div>
+          <h3>Project Title</h3>
+          <p>
+            One or two sentences on what the project is, the problem it solves,
+            and the most interesting thing about how you built it.
+          </p>
+          <div class="story-meta">
+            <span>2025</span>
+            <span>MATLAB · Numerical Methods</span>
+            <a href="https://github.com/yourusername/project">Code →</a>
+          </div>
+        </div>
+        <div class="thumb">image</div>
+      </article>
+
+      <article class="story">
+        <div>
+          <h3>Second Project Title</h3>
+          <p>
+            Short description written like an article teaser. Lead with the result,
+            then say how you got there.
+          </p>
+          <div class="story-meta">
+            <span>2024</span>
+            <span>Python · Data</span>
+            <a href="#">Write-up →</a>
+          </div>
+        </div>
+        <div class="thumb">image</div>
+      </article>
+
+      <article class="story">
+        <div>
+          <h3>Third Project Title</h3>
+          <p>
+            Short description of the project. Keep each one to two or three lines
+            so the list stays easy to skim.
+          </p>
+          <div class="story-meta">
+            <span>2023</span>
+            <span>Hardware · CAD</span>
+            <a href="#">Demo →</a>
+          </div>
+        </div>
+        <div class="thumb">image</div>
+      </article>
+    </section>
+
+    <hr class="rule">
+
+    <!-- ================= CONTACT ================= -->
+    <section class="contact" id="contact">
+      <h2>Get in touch</h2>
+      <p>
+        I'm happy to talk about roles, collaborations, or any of the projects above.
+        The quickest way to reach me is by email.
+      </p>
+      <a class="btn solid" href="mailto:you@example.com">Email me</a>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 Your Name · Built with plain HTML &amp; CSS · Hosted on GitHub Pages
+  </footer>
+
+  <script src="js/nav.js"></script>
+</body>
+</html>
