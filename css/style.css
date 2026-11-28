@@ -139,6 +139,7 @@ p { margin: 0 0 1.1em; }
   line-height: 1.5;
   color: var(--muted);
   margin-bottom: 28px;
+  justify-content: center;
 }
 
 hr.rule {
