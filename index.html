@@ -16,7 +16,8 @@
   <!-- Sticky navigation: stays at the top while scrolling -->
   <nav class="site-nav" aria-label="Main">
     <div class="inner">
-      <a class="brand" href="#top"><span class="full">Zack Reeve</span><span class="short">YN</span></a>
+      <a class="brand" href="#top"><span class="full">Zack Reeve <span class="portfolio">PORTFOLIO</span></span>
+        <span class="short">ZR</span></a>
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#resume">Resume</a></li>
@@ -30,110 +31,59 @@
 
 <!-- AVATAR / NAME =============================================-->
     <section class="hero" id="about">
-
       <div class="avatar-table">
-        <img class="avatar-photo" src="images/headshot.jpeg" alt="">
-        <div class="avatar-text"\>
-          <p class="portfolio">Portfolio</p>
+        <img class="avatar-photo" src="images/headshot.jpeg" alt="Zack Reeve">
+        <div class="avatar-text">
           <h1>Zack Reeve</h1>
           <p class="location">Berkley, MA · Open to opportunities</p>
+          <p class="location">Electrical Engineer · DSP · Sensing · Embedded Systems</p>
         </div>
       </div>
 
-      <p class="lede">
-        Electrical Engineer · DSP · Sensing · Embedded Systems
-      </p>
       
 <!-- SOCIALS / LINKS =================================================================-->
       <div class="socials-table">
         <div class="links">
           <a href="mailto:zackreeve@proton.me">Email</a>
+          <a href="https://www.linkedin.com/in/zackary-reeve-49338a156" target="_blank" rel="noopener noreferrer">LinkedIn</a>
           <a href="https://github.com/ZackReeve" target="_blank" rel="noopener noreferrer">GitHub</a>
-          <a href="https://www.linkedin.com/in/zackary-reeve-49338a156">LinkedIn</a>
         </div>
       </div>
 
-<!-- PERSONAL STATEMENT / ABOUT ==================================================-->
-      <p style="margin-top:32px">
-        Hey, I'm Zack.
-      </p>
-      <p>
-        You can find me at the pickleball courts, working on my 30 year old volvo,
-        or hanging out at a local coffee shop.
-      </p>
-      <p>
-        I'm currently a senior at the University of Massachusetts Dartmouth majoring in
-        electrical engineering.
-      </p>
-      <p>
-        I'm most interested in learning about sensing, embedded systems, communications, and digital signal processing - 
-        and I am currently looking for opportunities in these fields for underwater and oceanic applications.
-      </p>
-    </section>
 
-    <hr class="rule">
+<!-- PERSONAL STATEMENT / ABOUT ==================================================-->
+      <div class="personal-statement">
+        <p>
+          Hey, I'm Zack.
+        </p>
+        <p>
+          You can find me at the pickleball courts, working on my 30 year old volvo,
+          or hanging out at a local coffee shop.
+        </p>
+        <p>
+          I'm currently a senior at the University of Massachusetts Dartmouth majoring in
+          electrical engineering.
+        </p>
+        <p>
+          I'm most interested in learning about sensing, embedded systems, communications, and digital signal processing - 
+          and I am currently looking for opportunities in these fields for underwater and oceanic applications.
+        </p>
+      </div>
+    </section>
 
     <!-- ================= RESUME ================= -->
     <section id="resume">
       <div class="section-head">
         <h2>Resume</h2>
         <!-- REPLACE: put your resume PDF at files/resume.pdf -->
-        <a class="btn" href="files/resume.pdf" target="_blank" rel="noopener">Download PDF</a>
+        <a class="btn" href="files/resume.pdf" target="_blank" rel="noopener">Open In New Tab</a>
       </div>
 
-      <h4 class="subhead">Experience</h4>
-
-      <div class="entry">
-        <h3>Job Title</h3>
-        <span class="meta">2024 – Present</span>
-        <div class="org">Company Name · City, State</div>
-        <ul>
-          <li>Accomplishment with a measurable result, e.g. "Cut processing time 40% by…"</li>
-          <li>Another responsibility or achievement that shows impact.</li>
-          <li>Tools or methods you used to do it.</li>
-        </ul>
+      <div class="resume-viewer">
+        <iframe src="files/resume.pdf#view=FitH" title="Zack Reeve resume"></iframe>
       </div>
-
-      <div class="entry">
-        <h3>Previous Job Title</h3>
-        <span class="meta">2022 – 2024</span>
-        <div class="org">Company Name · City, State</div>
-        <ul>
-          <li>Accomplishment with a measurable result.</li>
-          <li>Another responsibility or achievement.</li>
-        </ul>
-      </div>
-
-      <div class="entry">
-        <h3>Internship Title</h3>
-        <span class="meta">Summer 2021</span>
-        <div class="org">Company Name · City, State</div>
-        <ul>
-          <li>What you built or learned.</li>
-        </ul>
-      </div>
-
-      <h4 class="subhead">Education</h4>
-
-      <div class="entry">
-        <h3>B.S. in Your Major</h3>
-        <span class="meta">2018 – 2022</span>
-        <div class="org">University Name · Minor, honors, GPA (optional)</div>
-      </div>
-
-      <h4 class="subhead">Skills</h4>
-      <ul class="tags">
-        <li>MATLAB</li>
-        <li>Python</li>
-        <li>Signal Processing</li>
-        <li>Linear Algebra</li>
-        <li>Git</li>
-        <li>Skill</li>
-        <li>Skill</li>
-      </ul>
     </section>
 
-    <hr class="rule">
 
     <!-- ================= PROJECTS ================= -->
     <section id="projects">
@@ -154,7 +104,6 @@
           </p>
           <div class="story-meta">
             <span>Ongoing</span>
-            <span></span> <!-- INSERT APPLICABLE SKILLS-->
           </div>
         </div>
         <div class="thumb">image</div>
@@ -169,7 +118,6 @@
           </p>
           <div class="story-meta">
             <span>Ongoing</span>
-            <span></span> <!-- INSERT APPLICABLE SKILLS-->
             <a href="#">Write-up →</a>
           </div>
         </div>
@@ -179,14 +127,11 @@
       
     </section>
 
-    <hr class="rule">
-
     <!-- ================= CONTACT ================= -->
     <section class="contact" id="contact">
       <h2>Get in touch</h2>
       <p>
-        I'm happy to talk about roles, collaborations, or any of the projects above.
-        The quickest way to reach me is by email.
+        Feel free to reach out. You can reach me quickest via email, I'd be happy to talk.
       </p>
       <a class="btn solid" href="mailto:ZackReeve@proton.me">Email me</a>
     </section>
