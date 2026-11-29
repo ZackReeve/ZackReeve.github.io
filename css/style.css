@@ -196,7 +196,7 @@ hr.rule {
   margin: 6px 0 0;
   border-top: 1px solid var(--faint);
   border-bottom: 1px solid var(--faint);
-  padding: 20px 0;
+  padding: 10px 0;
 }
 .socials-table .links { margin-left: 0; display: flex; gap: 70px; flex-wrap: wrap; justify-content: center}
 .socials-table .links a { color: var(--muted); text-decoration: none; }
